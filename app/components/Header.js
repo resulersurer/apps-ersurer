@@ -1,5 +1,6 @@
-// Server Component — Header renders static UI, Clock is a Client Component island
+// Server Component — Header renders static UI, Clock & NavTabs are Client Component islands
 import Clock from './Clock';
+import NavTabs from './NavTabs';
 
 export default function Header() {
   return (
@@ -25,6 +26,9 @@ export default function Header() {
             <span className="logo-sub">Hub</span>
           </div>
         </div>
+
+        {/* Navigation tabs */}
+        <NavTabs />
 
         {/* Right side: Clock + Active badge */}
         <div className="header-right">
